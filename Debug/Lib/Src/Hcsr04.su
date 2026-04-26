@@ -1,0 +1,3 @@
+Hcsr04.c:3:13:delay_us	16	static
+Hcsr04.c:9:6:hcsr04_init	24	static
+Hcsr04.c:28:7:hcsr04_read	24	static

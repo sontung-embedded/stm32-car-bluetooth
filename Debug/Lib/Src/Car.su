@@ -1,0 +1,4 @@
+Car.c:19:6:car_control	16	static
+Car.c:47:6:car_init	24	static
+Car.c:55:7:car_update	16	static
+Car.c:73:7:car_get_distance	4	static
